@@ -1,7 +1,7 @@
 Umanage
 =======
 
-Este es un API que ofrece servicios para la gestión académica de una institución universitaria, lo que corresponde a 
+Este es un API que ofrece servicios para la gestión académica de una institución universitaria, lo que corresponde a  generar los periodos académicos, programas académicos que incluyen añadir asignaturas, asignación de docentes y programación de horarios.
 
 Este proyecto esta generado con:
 
